@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ha">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Been Umar TV - News Hausa</title>
+  <meta name="description" content="Labarai na kullum: siyasa, lafiya, kasuwanci da sauran su.">
+  <style>
+    /* Very simple responsive styling */
+    :root{--max:900px;--accent:#0b3d91}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans",sans-serif;margin:0;color:#111;line-height:1.5}
+    header{background:linear-gradient(90deg, #0b3d91, #0053a6);color:white;padding:18px}
+    .container{max-width:var(--max);margin:18px auto;padding:0 16px}
+    .brand{font-size:1.4rem;font-weight:700}
+    nav{margin-top:8px}
+    nav a{color:white;text-decoration:none;margin-right:12px;font-size:0.95rem}
+    .hero{background:#f5f7fb;padding:16px;border-radius:8px}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+    @media(min-width:720px){.grid{grid-template-columns:2fr 1fr}}
+    article.card{background:white;padding:14px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+    .meta{font-size:0.85rem;color:#666}
+    .sidebar .card{position:sticky;top:18px}
+    footer{opacity:0.85;text-align:center;padding:18px;margin-top:22px;color:#333}
+    .read-more{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:6px;background:var(--accent);color:white;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Been Umar TV - <small>News Hausa</small></div>
+      <nav>
+        <a href="#">Gida</a>
+        <a href="#">Labarai</a>
+        <a href="#">Kasuwanci</a>
+        <a href="#">Lafiya</a>
+        <a href="#">Tuntube mu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Karanta sabbin labarai na yau</h1>
+      <p class="meta">Sabunta lokaci: <strong><!-- insert date here --></strong></p>
+    </section>
+
+    <div class="grid">
+      <div>
+        <!-- Latest article -->
+        <article class="card">
+          <h2>Sunayen labarin farko: Misali</h2>
+          <p class="meta">By Been Umar • 2 hours ago</p>
+          <p>Wannan misali ne na taƙaitaccen abun ciki. Canza wannan da labarinka na gaske. Rubuta labari mai kyau, mai keywords da hotuna don jan hankalin masu karatu.</p>
+          <a class="read-more" href="#">Ci gaba da karantawa →</a>
+        </article>
+
+        <!-- Repeat article blocks -->
+        <article class="card" style="margin-top:12px">
+          <h3>Sunan labari na biyu</h3>
+          <p class="meta">By Been Umar • 1 day ago</p>
+          <p>Takaitaccen preview na labarin.</p>
+          <a class="read-more" href="#">Ci gaba da karantawa →</a>
+        </article>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card">
+          <h4>Shahararrun labarai</h4>
+          <ul>
+            <li><a href="#">Labarin 1</a></li>
+            <li><a href="#">Labarin 2</a></li>
+            <li><a href="#">Labarin 3</a></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Tallafi & Siyarwa</h4>
+          <p>Don tallafa min, zaku iya turo: PayPal / Mobile money / Buy me a coffee</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      &copy; <span id="year"></span> Been Umar TV — Duk haƙƙi an tanada.
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
